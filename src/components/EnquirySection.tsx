@@ -28,6 +28,7 @@ export function EnquirySection({
   const [error, setError] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [emailCopied, setEmailCopied] = useState(false);
 
   useEffect(() => {
     if (preselectedTopics.length > 0) {
@@ -95,6 +96,16 @@ export function EnquirySection({
     }
   };
 
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(CONTACT.email);
+      setEmailCopied(true);
+      setTimeout(() => setEmailCopied(false), 2200);
+    } catch {
+      setEmailCopied(false);
+    }
+  };
+
   const mailtoHref = `mailto:${CONTACT.email}?subject=${encodeURIComponent(
     `Walk enquiry${selectedTopics.length > 0 ? `: ${selectedTopics[0]}` : ''}`
   )}&body=${encodeURIComponent(formattedMessage())}`;
@@ -136,12 +147,32 @@ export function EnquirySection({
 
               <div>
                 <span className="block text-xs font-medium text-[#F8F5EE]/70">Email</span>
-                <a
-                  href={`mailto:${CONTACT.email}`}
-                  className="mt-1 inline-block break-all text-lg font-medium text-[#F8F5EE] underline decoration-[#F8F5EE]/40 underline-offset-4 transition-colors hover:decoration-[#D99B26]"
-                >
-                  {CONTACT.email}
-                </a>
+                <div className="mt-1 flex flex-wrap items-center gap-3">
+                  <a
+                    href={`mailto:${CONTACT.email}`}
+                    className="break-all text-lg font-medium text-[#F8F5EE] underline decoration-[#F8F5EE]/40 underline-offset-4 transition-colors hover:decoration-[#D99B26]"
+                  >
+                    {CONTACT.email}
+                  </a>
+                  <button
+                    type="button"
+                    onClick={handleCopyEmail}
+                    aria-label="Copy email address"
+                    className="inline-flex min-h-8 items-center gap-1.5 rounded border border-[#F8F5EE]/30 px-2.5 py-1 text-xs font-medium text-[#F8F5EE]/90 transition-colors hover:bg-[#F8F5EE]/10 whitespace-nowrap cursor-pointer"
+                  >
+                    {emailCopied ? (
+                      <>
+                        <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Copied</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Copy</span>
+                      </>
+                    )}
+                  </button>
+                </div>
               </div>
 
               <div>
@@ -316,6 +347,7 @@ export function EnquirySection({
                     <input
                       id="enquiry-date"
                       type="date"
+                      min={new Date().toISOString().split('T')[0]}
                       value={preferredDate}
                       onChange={(e) => setPreferredDate(e.target.value)}
                       className="w-full min-h-11 rounded-md border border-[#DCD5C7] bg-[#F8F5EE] px-3 text-sm text-[#18201E] tabular-nums focus:border-[#12413F] focus:outline-none"

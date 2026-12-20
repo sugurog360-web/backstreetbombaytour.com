@@ -74,7 +74,7 @@ export const CONTACT = {
   fullName: 'Backstreet Bombay Tour',
   domain: 'https://backstreetbombaytour.com',
   domainLabel: 'backstreetbombaytour.com',
-  email: 'hello@backstreetbombaytour.com',
+  email: 'backstreetbombaytours@gmail.com',
   phoneDisplay: '+91 77000 44164',
   phoneHref: 'tel:+917700044164',
   whatsappBase: 'https://wa.me/917700044164',

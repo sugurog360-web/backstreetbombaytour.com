@@ -38,7 +38,7 @@ export function FoodTrailsSection({ onSelectTrailForEnquiry }: FoodTrailsSection
                 src={activeTrail.image}
                 alt={activeTrail.imageAlt}
                 fallbackTitle={activeTrail.title}
-                className="h-full w-full object-cover transition-transform duration-500"
+                className="h-full w-full object-cover animate-photo-in"
               />
               <figcaption className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent px-5 pb-3.5 pt-10 text-xs font-medium text-[#F8F5EE]/95">
                 {activeTrail.title} · {activeTrail.neighbourhood}

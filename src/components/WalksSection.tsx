@@ -67,7 +67,7 @@ export function WalksSection({ onOpenWalk, onQuickEnquire }: WalksSectionProps) 
 
         {/* All Walks: Featured editorial split */}
         {featuredWalk && (
-          <article className="mt-12 grid overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8] lg:grid-cols-12 lg:items-stretch">
+          <article className="mt-12 grid overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8] transition-all duration-200 hover:border-[#12413F]/35 hover:shadow-md lg:grid-cols-12 lg:items-stretch">
             <button
               type="button"
               onClick={() => onOpenWalk(featuredWalk)}
@@ -141,7 +141,7 @@ export function WalksSection({ onOpenWalk, onQuickEnquire }: WalksSectionProps) 
             {photoPair.map((walk) => (
               <article
                 key={walk.id}
-                className="group flex flex-col overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8]"
+                className="group flex flex-col overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8] transition-all duration-200 hover:border-[#12413F]/35 hover:shadow-md"
               >
                 <button
                   type="button"
@@ -204,7 +204,7 @@ export function WalksSection({ onOpenWalk, onQuickEnquire }: WalksSectionProps) 
           {plateWalks.map((walk) => (
             <article
               key={walk.id}
-              className="group flex flex-col overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8] transition-colors hover:border-[#12413F]/50"
+              className="group flex flex-col overflow-hidden rounded-lg border border-[#DCD5C7] bg-[#FFFDF8] transition-all duration-200 hover:border-[#12413F]/40 hover:shadow-md"
             >
               <button
                 type="button"

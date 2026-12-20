@@ -91,7 +91,7 @@ export function WalkDetailModal({ walk, onClose, onEnquire }: WalkDetailModalPro
             alt={current.alt}
             fallbackTitle={walk.title}
             loading="eager"
-            className={`h-full w-full object-cover ${objectPosClass}`}
+            className={`h-full w-full object-cover animate-photo-in ${objectPosClass}`}
           />
 
           {gallery.length > 1 && (

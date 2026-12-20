@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUp } from 'lucide-react';
 import {
   CONTACT,
   GUEST_MOMENTS,
@@ -14,6 +14,7 @@ import { SafeImage } from './components/SafeImage';
 import { WalksSection } from './components/WalksSection';
 import { FoodTrailsSection } from './components/FoodTrailsSection';
 import { WalkDetailModal } from './components/WalkDetailModal';
+import { FaqSection } from './components/FaqSection';
 import { EnquirySection } from './components/EnquirySection';
 
 export default function App() {
@@ -61,6 +62,9 @@ export default function App() {
 
           <div className="relative z-10 mx-auto flex w-full max-w-[1200px] items-end justify-between gap-8 px-5 pb-14 pt-28 sm:px-8 sm:pb-16">
             <div className="max-w-2xl text-[#F8F5EE]">
+              <p className="mb-4 text-xs font-medium tracking-[0.14em] text-[#D99B26]">
+                South Mumbai · Guided on Foot
+              </p>
               <h1 className="font-display text-[clamp(2.8rem,5.4vw,4.9rem)] font-semibold leading-[1.03] tracking-tight text-balance">
                 Walk Mumbai’s lanes, markets and cafés on foot.
               </h1>
@@ -313,6 +317,9 @@ export default function App() {
           </div>
         </section>
 
+        {/* Practical FAQ */}
+        <FaqSection />
+
         {/* Enquiry Studio */}
         <EnquirySection
           preselectedTopics={preselectedTopics}
@@ -320,60 +327,85 @@ export default function App() {
         />
       </main>
 
-      {/* Quiet minimal footer */}
-      <footer className="bg-[#0D302E] px-5 py-10 text-[#F8F5EE] sm:px-8">
+      {/* Refined 3-column architectural footer */}
+      <footer className="border-t border-[#F8F5EE]/15 bg-[#0D302E] px-5 py-14 text-[#F8F5EE] sm:px-8">
         <div className="mx-auto max-w-[1200px]">
-          <div className="flex flex-col gap-6 border-b border-[#F8F5EE]/15 pb-8 md:flex-row md:items-center md:justify-between">
-            <div>
+          <div className="grid gap-10 border-b border-[#F8F5EE]/15 pb-10 md:grid-cols-12">
+            <div className="md:col-span-5">
               <a
                 href="#top"
                 className="font-display text-3xl font-semibold tracking-tight text-[#F8F5EE]"
               >
                 {CONTACT.fullName}
               </a>
-              <p className="mt-1.5 text-sm text-[#F8F5EE]/75">
-                Meeting points are agreed for each walk in South Mumbai.
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#F8F5EE]/75">
+                Small, unhurried neighbourhood walks and food trails led on foot. Meeting points are
+                agreed directly for each walk in South Mumbai.
               </p>
             </div>
 
-            <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-              <a href="#walks" className="text-[#F8F5EE]/80 hover:text-[#F8F5EE] transition-colors">
+            <nav
+              aria-label="Footer navigation"
+              className="md:col-span-3 flex flex-col gap-2.5 text-sm"
+            >
+              <span className="text-xs font-semibold text-[#F8F5EE]/55 mb-1">Explore</span>
+              <a href="#walks" className="text-[#F8F5EE]/85 hover:text-[#F8F5EE] transition-colors w-fit">
                 Walks
               </a>
               <a
                 href="#food-trails"
-                className="text-[#F8F5EE]/80 hover:text-[#F8F5EE] transition-colors"
+                className="text-[#F8F5EE]/85 hover:text-[#F8F5EE] transition-colors w-fit"
               >
                 Food Trails
               </a>
-              <a href="#guide" className="text-[#F8F5EE]/80 hover:text-[#F8F5EE] transition-colors">
+              <a href="#guide" className="text-[#F8F5EE]/85 hover:text-[#F8F5EE] transition-colors w-fit">
                 Your Guide
               </a>
               <a
-                href="#enquire"
-                className="text-[#F8F5EE]/80 hover:text-[#F8F5EE] transition-colors"
+                href="#guest-experience"
+                className="text-[#F8F5EE]/85 hover:text-[#F8F5EE] transition-colors w-fit"
               >
-                Enquire
+                Guest Stories
+              </a>
+              <a href="#faq" className="text-[#F8F5EE]/85 hover:text-[#F8F5EE] transition-colors w-fit">
+                FAQ
               </a>
             </nav>
-          </div>
 
-          <div className="mt-6 flex flex-col gap-2 text-xs text-[#F8F5EE]/70 sm:flex-row sm:items-center sm:justify-between">
-            <p className="break-words">
+            <div className="md:col-span-4 flex flex-col gap-2.5 text-sm">
+              <span className="text-xs font-semibold text-[#F8F5EE]/55 mb-1">Direct contact</span>
+              <a
+                href={`mailto:${CONTACT.email}`}
+                className="break-all text-[#F8F5EE]/90 underline decoration-[#F8F5EE]/30 underline-offset-4 hover:text-[#D99B26] hover:decoration-[#D99B26] transition-colors w-fit"
+              >
+                {CONTACT.email}
+              </a>
+              <a
+                href={CONTACT.phoneHref}
+                className="tabular-nums text-[#F8F5EE]/90 hover:text-[#D99B26] transition-colors w-fit"
+              >
+                WhatsApp: {CONTACT.phoneDisplay}
+              </a>
               <a
                 href={CONTACT.domain}
                 target="_blank"
                 rel="noreferrer"
-                className="underline decoration-[#F8F5EE]/35 underline-offset-4 hover:text-[#F8F5EE]"
+                className="text-[#F8F5EE]/85 underline decoration-[#F8F5EE]/30 underline-offset-4 hover:text-[#D99B26] hover:decoration-[#D99B26] transition-colors w-fit"
               >
                 {CONTACT.domainLabel}
               </a>
-              <span className="mx-2" aria-hidden="true">·</span>
-              {CONTACT.email}
-              <span className="mx-2" aria-hidden="true">·</span>
-              WhatsApp: {CONTACT.phoneDisplay}
-            </p>
-            <p>&copy; {new Date().getFullYear()} {CONTACT.fullName}</p>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-col gap-4 text-xs text-[#F8F5EE]/65 sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; {new Date().getFullYear()} {CONTACT.fullName}. All rights reserved.</p>
+            <a
+              href="#top"
+              className="inline-flex items-center gap-1.5 font-medium text-[#F8F5EE]/80 transition-colors hover:text-[#D99B26] w-fit"
+            >
+              <span>Back to top</span>
+              <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </footer>
