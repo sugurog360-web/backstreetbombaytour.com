@@ -1,0 +1,6 @@
+{
+  "name": "Backstreet Bombay Tour",
+  "description": "Small-group walking tours through Girgaon, Crawford Market, Irani cafés and Mumbai's lived-in lanes. Explore routes, food trails, and enquire directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
