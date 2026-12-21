@@ -82,19 +82,19 @@ export const CONTACT = {
 };
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/real/girgaon-lane-hero.webp',
+  src: 'src/assets/images/real/girgaon-lane-hero.webp',
   alt: 'Girgaon lane at dusk in South Mumbai, warm lights over a street chai cart beneath balconies and string lights',
   caption: 'Girgaon, after dusk',
 };
 
 export const LANDMARK_IMAGE = {
-  src: '/src/assets/images/real/chowpatty-evening.webp',
+  src: 'src/assets/images/real/chowpatty-evening.webp',
   alt: 'The Taj Mahal Palace façade in South Mumbai at dusk with pigeons gathered along Apollo Bunder',
   caption: 'Apollo Bunder, South Mumbai',
 };
 
 export const GUIDE_IMAGE = {
-  src: '/src/assets/images/real/guide-profile.webp',
+  src: 'src/assets/images/real/guide-profile.webp',
   alt: 'The local guide from Backstreet Bombay Tour standing at the Gateway of India in golden morning light',
   caption: 'Gateway of India, South Mumbai',
 };
@@ -128,26 +128,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'South Mumbai terminus square',
     stationFinish: 'Chhatrapati Shivaji Terminus (CST)',
-    image: '/src/assets/images/real/cst-precinct.webp',
+    image: 'src/assets/images/real/cst-precinct.webp',
     imageAlt: 'Ornate stonework of Chhatrapati Shivaji Terminus in Mumbai with yellow-and-black taxis passing out front',
     gallery: [
       {
-        src: '/src/assets/images/real/cst-precinct.webp',
+        src: 'src/assets/images/real/cst-precinct.webp',
         alt: 'Ornate stonework of Chhatrapati Shivaji Terminus with yellow-and-black taxis passing out front',
         caption: 'Chhatrapati Shivaji Terminus façade & Kaali Peeli taxis',
       },
       {
-        src: '/src/assets/images/walk_cst_fort_1797773971738.jpg',
+        src: 'src/assets/images/walk_cst_fort_1797773971738.jpg',
         alt: 'Shaded sandstone Gothic arches and colonnade walkway leading toward CST in morning light',
         caption: 'Morning light under the stone colonnades facing the terminus',
       },
       {
-        src: '/src/assets/images/real/mumbai-local.webp',
+        src: 'src/assets/images/real/mumbai-local.webp',
         alt: 'Commuters waiting along a Mumbai suburban railway platform beside an arriving train',
         caption: 'Suburban commuter flow inside the station precinct',
       },
       {
-        src: '/src/assets/images/route_irani_cafe_table_1797777858885.jpg',
+        src: 'src/assets/images/route_irani_cafe_table_1797777858885.jpg',
         alt: 'Classic Irani café interior with marble-topped table, cutting chai and buttered bun maska',
         caption: 'Chai and bun maska pause at a heritage Irani café nearby',
       },
@@ -176,26 +176,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Worli Koliwada entrance lane',
     stationFinish: 'Main road taxi stand toward Dadar / Lower Parel',
-    image: '/src/assets/images/real/worli-fishing-village.webp',
+    image: 'src/assets/images/real/worli-fishing-village.webp',
     imageAlt: 'Painted wooden fishing boats moored in calm water at Worli Koliwada with the Bandra–Worli Sea Link in the mist',
     gallery: [
       {
-        src: '/src/assets/images/real/worli-fishing-village.webp',
+        src: 'src/assets/images/real/worli-fishing-village.webp',
         alt: 'Painted wooden fishing boats moored in calm water looking toward the Bandra–Worli Sea Link',
         caption: 'Moored Koli boats looking out to the Bandra–Worli Sea Link',
       },
       {
-        src: '/src/assets/images/walk_worli_coast_1797773974583.jpg',
+        src: 'src/assets/images/walk_worli_coast_1797773974583.jpg',
         alt: 'Wooden fishing boats and drying nets along the basalt stones of Worli Koliwada shoreline',
         caption: 'Shoreline landings, drying nets and working vessels at low tide',
       },
       {
-        src: '/src/assets/images/real/walk-mohammed-ali-road.webp',
+        src: 'src/assets/images/real/walk-mohammed-ali-road.webp',
         alt: 'Fish vendor weighing the day’s fresh catch in front of buyers at a busy Mumbai market',
         caption: 'Morning catch auction and local seafood trade',
       },
       {
-        src: '/src/assets/images/real/guest-seafront.webp',
+        src: 'src/assets/images/real/guest-seafront.webp',
         alt: 'Small group of guests walking along the Mumbai seafront kerb at dusk',
         caption: 'Evening sea breeze finishing out along the bayfront',
       },
@@ -223,27 +223,27 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Mohammed Ali Road side corner',
     stationFinish: 'Grant Road / Charni Road',
-    image: '/src/assets/images/real/chor-bazaar.webp',
+    image: 'src/assets/images/real/chor-bazaar.webp',
     imageAlt: 'A shopkeeper standing beside restored carved wooden chairs along the narrow lanes of Chor Bazaar in Mumbai',
     gallery: [
       {
-        src: '/src/assets/images/real/chor-bazaar.webp',
+        src: 'src/assets/images/real/chor-bazaar.webp',
         alt: 'A shopkeeper standing beside restored carved wooden chairs along Mutton Street',
         caption: 'Furniture restorer and carved chairs along Mutton Street',
         objectPosition: 'top',
       },
       {
-        src: '/src/assets/images/walk_chor_bazaar_1797773971623.jpg',
+        src: 'src/assets/images/walk_chor_bazaar_1797773971623.jpg',
         alt: 'Antique shopfront stocked with vintage brass oil lamps, carved teak frames and copper vessels',
         caption: 'Brass oil lamps, copperware and teak frames inside an antique corner',
       },
       {
-        src: '/src/assets/images/real/old-shopfronts.webp',
+        src: 'src/assets/images/real/old-shopfronts.webp',
         alt: 'Locals conversing outside vintage painted electrical and grocery shopfronts',
         caption: 'Older neighbourhood corners and trade signboards nearby',
       },
       {
-        src: '/src/assets/images/real/street-snacks.webp',
+        src: 'src/assets/images/real/street-snacks.webp',
         alt: 'Street food vendor lifting freshly fried snacks out of a steaming kadhai',
         caption: 'Warm snacks fried fresh along the side lanes of Bhendi Bazaar',
       },
@@ -271,26 +271,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Agreed South Mumbai station forecourt',
     stationFinish: 'Churchgate or CST corridor',
-    image: '/src/assets/images/real/mumbai-local.webp',
+    image: 'src/assets/images/real/mumbai-local.webp',
     imageAlt: 'Commuters waiting along a busy Mumbai suburban railway station platform beside a local train',
     gallery: [
       {
-        src: '/src/assets/images/real/mumbai-local.webp',
+        src: 'src/assets/images/real/mumbai-local.webp',
         alt: 'Commuters waiting along a busy Mumbai suburban railway station platform',
         caption: 'Everyday platform rhythm along Mumbai’s suburban rail network',
       },
       {
-        src: '/src/assets/images/route_mumbai_local_view_1797777857312.jpg',
+        src: 'src/assets/images/route_mumbai_local_view_1797777857312.jpg',
         alt: 'Cream-and-purple Mumbai local train paused beneath an old Victorian cast-iron station roof',
         caption: 'Heritage cast-iron train shed and hanging indicator boards',
       },
       {
-        src: '/src/assets/images/real/old-shopfronts.webp',
+        src: 'src/assets/images/real/old-shopfronts.webp',
         alt: 'Locals gathered outside small ground-floor shops just off a station lane',
         caption: 'Neighbourhood shopfronts steps beyond the exit bridge',
       },
       {
-        src: '/src/assets/images/real/walk-irani-cafe.webp',
+        src: 'src/assets/images/real/walk-irani-cafe.webp',
         alt: 'Vendor passing a chilled glass over the counter inside a small Mumbai drink stall',
         caption: 'Quick refreshment pause at a station-side drink stall',
       },
@@ -318,26 +318,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Near Crawford Market north gate',
     stationFinish: 'Marine Lines / Masjid',
-    image: '/src/assets/images/real/mumbai-bazaar.webp',
+    image: 'src/assets/images/real/mumbai-bazaar.webp',
     imageAlt: 'Vendor weighing produce under warm hanging lamps inside a bustling covered Mumbai bazaar',
     gallery: [
       {
-        src: '/src/assets/images/real/mumbai-bazaar.webp',
+        src: 'src/assets/images/real/mumbai-bazaar.webp',
         alt: 'Vendor weighing goods beneath warm hanging lamps inside a covered bazaar',
         caption: 'Close-packed stalls illuminated inside the market hall',
       },
       {
-        src: '/src/assets/images/route_crawford_market_1797777858358.jpg',
+        src: 'src/assets/images/route_crawford_market_1797777858358.jpg',
         alt: 'Norman-Gothic sandstone clock tower and archway entrance of Crawford Market with flower sellers',
         caption: 'Crawford Market archway and morning marigold sellers',
       },
       {
-        src: '/src/assets/images/real/food-lalbaug-spices.webp',
+        src: 'src/assets/images/real/food-lalbaug-spices.webp',
         alt: 'Open burlap sacks brimming with dried chillies, turmeric and whole spices',
         caption: 'Whole spices and dried chillies sold by weight',
       },
       {
-        src: '/src/assets/images/real/street-snacks.webp',
+        src: 'src/assets/images/real/street-snacks.webp',
         alt: 'Vendor preparing sizzling street snacks along a crowded market lane',
         caption: 'Savoury street snacks cooked fresh between market alleys',
       },
@@ -365,26 +365,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Horniman Circle garden edge',
     stationFinish: 'Churchgate / CST',
-    image: '/src/assets/images/real/fort-heritage.webp',
+    image: 'src/assets/images/real/fort-heritage.webp',
     imageAlt: 'Historic Brady House façade in Mumbai’s Fort Heritage District photographed with passing cyclist and street truck',
     gallery: [
       {
-        src: '/src/assets/images/real/fort-heritage.webp',
+        src: 'src/assets/images/real/fort-heritage.webp',
         alt: 'Historic Brady House façade in Fort Heritage District with a passing cyclist',
         caption: 'Brady House and surrounding commercial façades in Fort',
       },
       {
-        src: '/src/assets/images/route_horniman_circle_1797777858866.jpg',
+        src: 'src/assets/images/route_horniman_circle_1797777858866.jpg',
         alt: 'Curved neoclassical stone arcades and banyan trees around Horniman Circle',
         caption: 'Horniman Circle’s shaded crescent colonnades',
       },
       {
-        src: '/src/assets/images/walk_cst_fort_1797773971738.jpg',
+        src: 'src/assets/images/walk_cst_fort_1797773971738.jpg',
         alt: 'Morning shadows falling across carved Gothic arches on the Fort walkway',
         caption: 'Carved basalt stonework along the old fort boundary',
       },
       {
-        src: '/src/assets/images/route_irani_cafe_table_1797777858885.jpg',
+        src: 'src/assets/images/route_irani_cafe_table_1797777858885.jpg',
         alt: 'Irani café table with warm bun maska and milky chai inside a checkered-tile room',
         caption: 'A quiet pause inside a century-old Fort café',
       },
@@ -412,26 +412,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Mahim / Sion station side',
     stationFinish: 'Mahim or Matunga Road',
-    image: '/src/assets/images/real/dharavi-workshops.webp',
+    image: 'src/assets/images/real/dharavi-workshops.webp',
     imageAlt: 'Close-up of a potter’s hands shaping wet clay on a spinning wheel inside a local workshop',
     gallery: [
       {
-        src: '/src/assets/images/real/dharavi-workshops.webp',
+        src: 'src/assets/images/real/dharavi-workshops.webp',
         alt: 'Close-up of a potter’s hands shaping wet clay on a spinning wheel',
         caption: 'Clay thrown by hand in a family workshop',
       },
       {
-        src: '/src/assets/images/route_dharavi_pottery_1797777859293.jpg',
+        src: 'src/assets/images/route_dharavi_pottery_1797777859293.jpg',
         alt: 'Rows of handmade terracotta clay pots drying in morning sun in Kumbharwada',
         caption: 'Terracotta vessels laid out to dry in the Kumbharwada courtyard',
       },
       {
-        src: '/src/assets/images/real/walk-chawl-courtyard.webp',
+        src: 'src/assets/images/real/walk-chawl-courtyard.webp',
         alt: 'Inner residential courtyard lined with painted wooden shutters and overhead laundry lines',
         caption: 'Everyday living spaces woven directly beside workshops',
       },
       {
-        src: '/src/assets/images/real/old-shopfronts.webp',
+        src: 'src/assets/images/real/old-shopfronts.webp',
         alt: 'Small ground-floor trade shops and neighbours chatting along a narrow lane',
         caption: 'Neighbourhood corner shops linking the workshop alleys',
       },
@@ -459,26 +459,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Kala Ghoda junction corner',
     stationFinish: 'Churchgate',
-    image: '/src/assets/images/kala_ghoda_mumbai_1797774687454.jpg',
+    image: 'src/assets/images/kala_ghoda_mumbai_1797774687454.jpg',
     imageAlt: 'Shaded cobbled street in Mumbai’s Kala Ghoda art precinct lined with basalt stone buildings, banyan trees and a black-and-yellow taxi',
     gallery: [
       {
-        src: '/src/assets/images/kala_ghoda_mumbai_1797774687454.jpg',
+        src: 'src/assets/images/kala_ghoda_mumbai_1797774687454.jpg',
         alt: 'Shaded cobbled lane in Kala Ghoda art precinct with basalt heritage verandas and a taxi',
         caption: 'Gallery doorways and banyan shade along Kala Ghoda’s cobbled lanes',
       },
       {
-        src: '/src/assets/images/route_horniman_circle_1797777858866.jpg',
+        src: 'src/assets/images/route_horniman_circle_1797777858866.jpg',
         alt: 'Neoclassical stone arcades around Horniman Circle just north of the art district',
         caption: 'Connecting stone arcades walking up toward Horniman Circle',
       },
       {
-        src: '/src/assets/images/real/chowpatty-evening.webp',
+        src: 'src/assets/images/real/chowpatty-evening.webp',
         alt: 'Taj Mahal Palace façade and pigeons at Apollo Bunder at dusk',
         caption: 'Apollo Bunder and the harbour edge just south of the precinct',
       },
       {
-        src: '/src/assets/images/route_irani_cafe_table_1797777858885.jpg',
+        src: 'src/assets/images/route_irani_cafe_table_1797777858885.jpg',
         alt: 'Marble-topped café table with chai and bun maska beneath shuttered windows',
         caption: 'Afternoon chai pause inside a classic South Mumbai café',
       },
@@ -506,26 +506,26 @@ export const WALKS: WalkRoute[] = [
     ],
     meetingArea: 'Girgaon back lane near Opera House',
     stationFinish: 'Charni Road',
-    image: '/src/assets/images/chowpatty_shoreline_1797774689448.jpg',
+    image: 'src/assets/images/chowpatty_shoreline_1797774689448.jpg',
     imageAlt: 'Golden sunset over Girgaon Chowpatty beach and the sweeping curve of Marine Drive in South Mumbai',
     gallery: [
       {
-        src: '/src/assets/images/chowpatty_shoreline_1797774689448.jpg',
+        src: 'src/assets/images/chowpatty_shoreline_1797774689448.jpg',
         alt: 'Golden sunset over Girgaon Chowpatty beach and the sweeping curve of Marine Drive',
         caption: 'Sunset tide along Girgaon Chowpatty beach',
       },
       {
-        src: '/src/assets/images/route_marine_drive_promenade_1797777858886.jpg',
+        src: 'src/assets/images/route_marine_drive_promenade_1797777858886.jpg',
         alt: 'Pastel Art Deco buildings and walkers gathered along the Marine Drive promenade',
         caption: 'Art Deco seafront and evening promenade at Marine Drive',
       },
       {
-        src: '/src/assets/images/hero_girgaon_lane_1797773971240.jpg',
+        src: 'src/assets/images/hero_girgaon_lane_1797773971240.jpg',
         alt: 'Historic Girgaon neighbourhood lane at twilight with a black-and-yellow taxi',
         caption: 'Back lanes of Girgaon just inland from the shoreline',
       },
       {
-        src: '/src/assets/images/real/girgaon-lane-hero.webp',
+        src: 'src/assets/images/real/girgaon-lane-hero.webp',
         alt: 'Warmly lit chai cart glowing beneath balconies along a Girgaon street after dusk',
         caption: 'Evening chai cart lit up beneath Girgaon’s timber balconies',
       },
@@ -551,7 +551,7 @@ export const FOOD_TRAILS: FoodTrail[] = [
       'Flower vendors stringing jasmine and marigold garlands',
       'Traditional filter coffee and crisp morning breakfast stop',
     ],
-    image: '/src/assets/images/real/food-matunga-market.webp',
+    image: 'src/assets/images/real/food-matunga-market.webp',
     imageAlt: 'Morning fruit and produce stalls along a Matunga street beside a local falooda cart',
   },
   {
@@ -570,7 +570,7 @@ export const FOOD_TRAILS: FoodTrail[] = [
       'Coconut, kokum, and regional pantry staples used in coastal homes',
       'Classic savoury Maharashtrian snacks tasted fresh off the griddle',
     ],
-    image: '/src/assets/images/real/food-dadar-market.webp',
+    image: 'src/assets/images/real/food-dadar-market.webp',
     imageAlt: 'A vendor arranging apples and fresh gourds on mats along a lively Dadar market street',
   },
   {
@@ -589,7 +589,7 @@ export const FOOD_TRAILS: FoodTrail[] = [
       'Traditional stone-grinding spice mills working to family recipes',
       'Curated stop at the historic Dr. Bhau Daji Lad Museum',
     ],
-    image: '/src/assets/images/real/food-lalbaug-spices.webp',
+    image: 'src/assets/images/real/food-lalbaug-spices.webp',
     imageAlt: 'Stacked burlap sacks overflowing with whole dried chillies, turmeric, ginger, garlic and spices at a market stall',
   },
   {
@@ -608,7 +608,7 @@ export const FOOD_TRAILS: FoodTrail[] = [
       'Practical tips for tempering, layering spices, and flatbread dough',
       'Unhurried sit-down meal hosted in a lived-in home',
     ],
-    image: '/src/assets/images/real/food-home-cooking.webp',
+    image: 'src/assets/images/real/food-home-cooking.webp',
     imageAlt: 'A rich spiced Indian dish garnished with fresh coriander cooking inside a dark kadhai pan',
   },
   {
@@ -627,7 +627,7 @@ export const FOOD_TRAILS: FoodTrail[] = [
       'Balancing oil, salt, roasted fenugreek, and mustard seeds',
       'Tasting flight of homemade chutneys and coastal condiments',
     ],
-    image: '/src/assets/images/real/food-pickles-preserves.webp',
+    image: 'src/assets/images/real/food-pickles-preserves.webp',
     imageAlt: 'Two glass jars filled with homemade pickled vegetables, bay leaves and whole mustard seeds',
   },
 ];
@@ -658,21 +658,21 @@ export const WALK_STEPS: WalkStep[] = [
 export const GUEST_MOMENTS: GuestMoment[] = [
   {
     id: 'seafront',
-    image: '/src/assets/images/real/guest-seafront.webp',
+    image: 'src/assets/images/real/guest-seafront.webp',
     alt: 'Four guests together with the guide along a Mumbai seafront kerb at dusk',
     place: 'Dusk along the seafront',
     caption: 'A small group pausing together as evening traffic and harbour lights come on.',
   },
   {
     id: 'cafe',
-    image: '/src/assets/images/real/guest-cafe-selfie.webp',
+    image: 'src/assets/images/real/guest-cafe-selfie.webp',
     alt: 'The guide taking a photo with guests around a wooden table inside a classic red-banquette café',
     place: 'Old Mumbai café stop',
     caption: 'Rest your feet, talk over the lanes just walked, and linger over cold drinks.',
   },
   {
     id: 'table',
-    image: '/src/assets/images/real/guest-restaurant-table.webp',
+    image: 'src/assets/images/real/guest-restaurant-table.webp',
     alt: 'Guests and the guide smiling over lunch at a restaurant table beneath framed black-and-white photographs',
     place: 'Shared tables after the walk',
     caption: 'Warm lunches beneath framed city photographs after a full morning on foot.',
